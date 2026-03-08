@@ -1,0 +1,310 @@
+/*body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ffe6f0, #fff7e6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 20px;
+    color: #333;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #d6336c;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+
+input[type="text"], select {
+    padding: 12px 16px;
+    margin: 10px 0;
+    font-size: 1rem;
+    border: 2px solid #ffb6b9;
+    border-radius: 12px;
+    outline: none;
+    transition: all 0.3s ease;
+    width: 200px;
+    text-align: center;
+}
+
+input[type="text"]:focus, select:focus {
+    border-color: #d6336c;
+    box-shadow: 0 0 10px rgba(214, 51, 108, 0.3);
+}
+
+
+button {
+    background-color: #ff6f91;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    margin-top: 20px;
+    font-size: 1rem;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+button:hover {
+    background-color: #d6336c;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+#output {
+    margin-top: 40px;
+    padding: 20px 30px;
+    background: #fff0f5;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    font-size: 1.2rem;
+    text-align: center;
+    min-width: 250px;
+    max-width: 400px;
+    word-wrap: break-word;
+}
+
+#output.show {
+    animation: fadeIn 0.6s ease forwards;
+}
+
+.confetti {
+    position: absolute;
+    top: -10px;
+    width: 10px;
+    height: 10px;
+    background-color: transparent; 
+    opacity: 0.8;
+    border-radius: 50%;
+    z-index: 9999;
+    pointer-events: none;
+    animation-duration: 10s;
+    animation-fill-mode: forwards;
+    animation-timing-function: cubic-bezier(.5,.5,0,1);
+    will-change: transform, background-color; 
+}
+
+
+.confetti::before,
+.confetti::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: inherit;
+    height: inherit;
+    background-color: var(--color); 
+    border-radius: inherit;
+    animation-duration: inherit;
+    animation-delay: random();
+}
+
+
+.left-to-right {
+    right: -10px;
+    animation-name: moveLeftToRight;
+}
+.right-to-left {
+    left: -10px;
+    animation-name: moveRightToLeft;
+}
+
+
+.circle {
+    --shape: circle();
+}
+.square {
+    --shape: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+.star {
+    --shape: polygon(
+        50% 0%,
+        60% 35%,
+        100% 35%,
+        65% 55%,
+        80% 100%,
+        50% 75%,
+        20% 100%,
+        35% 55%,
+        0% 35%,
+        40% 35%
+    );
+}
+
+
+.small {
+    width: 8px;
+    height: 8px;
+}
+.medium {
+    width: 10px;
+    height: 10px;
+}
+.large {
+    width: 12px;
+    height: 12px;
+}
+
+
+@for $i from 1 through 100 {
+    .confetti-#{$i} {
+        --color: hsl(random(360), 100%, 60%); 
+        --size-class: #{random(3)+1}; 
+        &::before {
+            clip-path: var(--shape); 
+        }
+        &::after {
+            clip-path: var(--shape); 
+        }
+        animation-delay: #{random(10)/10}s; 
+    }
+}
+
+
+@keyframes moveLeftToRight {
+    0%, 100% {
+        transform: translateX(-10vw);
+    }
+    50% {
+        transform: translateX(calc(100vw + 10px));
+    }
+}
+
+
+@keyframes moveRightToLeft {
+    0%, 100% {
+        transform: translateX(calc(100vw + 10px));
+    }
+    50% {
+        transform: translateX(-10vw);
+    }
+}
+
+*/
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%); /*linear-gradient(135deg, #ffe6f0, #fff7e6);*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 20px;
+    color: #333;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #d6336c;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+
+input[type="text"], select {
+    padding: 12px 16px;
+    margin: 10px 0;
+    font-size: 1rem;
+    border: 2px solid #ffb6b9;
+    border-radius: 12px;
+    outline: none;
+    transition: all 0.3s ease;
+    width: 200px;
+    text-align: center;
+}
+
+input[type="text"]:focus, select:focus {
+    border-color: #d6336c;
+    box-shadow: 0 0 10px rgba(214, 51, 108, 0.3);
+}
+
+
+button {
+    background-color: #ff6f91;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    margin-top: 20px;
+    font-size: 1rem;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.button-glass {
+  /* Основные настройки */
+  padding: 14px 32px;
+  border: none;
+  border-radius: 50px; /* Сильно скругленная */
+  font-size: 18px;
+  font-weight: 600;
+  color: #4a3b5e; /* Темно-сиреневый текст для контраста */
+  cursor: pointer;
+  
+  /* Стеклянный эффект */
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  
+  /* Плавность */
+  transition: all 0.3s ease;
+}
+button:hover {
+    background-color: #d6336c;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+#output {
+    margin-top: 40px;
+    padding: 20px 30px;
+    background: #fff0f5;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    font-size: 1.2rem;
+    text-align: center;
+    min-width: 250px;
+    max-width: 400px;
+    word-wrap: break-word;
+}
+
+#output.show {
+    animation: fadeIn 0.6s ease forwards;
+}
+
+.confetti {
+    position: fixed;
+    top: -10px;
+    width: 40px;
+    height: 40px;
+    background: radial-gradient(circle, rgb(255, 0, 221), rgb(255, 255, 255), rgb(167, 20, 20)); /*conic-gradient(red, rgb(255, 0, 157), green, blue, rgb(255, 123, 0));*/
+    opacity: 0.8;
+    border-radius: 80%;
+    z-index: 9999;
+    pointer-events: none;
+    animation-name: fall;
+    animation-timing-function: linear;
+}
+
+
+
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+    }
+}
